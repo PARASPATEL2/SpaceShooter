@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">SpaceShooterGame</string>
+    <string name="error_no_message">(no message)</string>
+    <string name="menu_title">SPACE SHOOTER</string>
+    <string name="menu_tap_to_start">Tap to Start</string>
+    <string name="label_gold">Gold: %1$d</string>
+    <string name="label_ship">Ship: %1$s</string>
+    <string name="unknown_ship">?</string>
+    <string name="menu_store_hint">Tap with 2 fingers for Store</string>
+    <string name="label_last_error">Last error:</string>
+    <string name="error_screenshot_hint">Screenshot this text</string>
+    <string name="loading">Loading...</string>
+    <string name="store_title">STORE (Between Levels)</string>
+    <string name="store_level_info">Level %1$d (Next: %2$d kills)</string>
+    <string name="store_continue_hint">Tap bottom to continue</string>
+    <string name="game_over_title">GAME OVER</string>
+    <string name="game_over_tap_to_retry">Tap to Retry</string>
+    <string name="you_win_title">YOU WIN!</string>
+    <string name="you_win_message">All 100 Levels Completed</string>
+    <string name="you_win_tap_to_play_again">Tap to Play Again</string>
+    <string name="hud_level_kills">Lvl %1$d  %2$d/%3$d</string>
+    <string name="hud_lives">Lives: %1$d</string>
+    <string name="hud_hp">HP: %1$d/%2$d</string>
+    <string name="hud_ammo">Ammo: %1$d/%2$d</string>
+    <string name="special_ready">Special: READY (2 fingers)</string>
+    <string name="special_cooldown">Special: %1$.1fs</string>
+    <string name="ship_stats">DMG %1$d  Fire %2$d/s  Ammo %3$d</string>
+    <string name="ship_selected">SELECTED</string>
+    <string name="ship_tap_to_select">TAP TO SELECT</string>
+    <string name="ship_buy">BUY %1$d</string>
+</resources>
